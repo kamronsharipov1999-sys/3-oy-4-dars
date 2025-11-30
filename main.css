@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-block: 0;
+}
+a {
+    text-decoration-line: none;
+}
+
+img {
+    display: block;
+}
+
+.container {
+    width: 1240px;
+    padding-inline: 20px;
+    margin-inline: auto;
+}
+
+.site-header {
+    padding: 20px;
+}
+.headr-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-list {
+    display: flex;
+    gap: 18px;
+}
+
+.navbar-link {
+    background-color: aquamarine;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.navbar-link:hover {
+    background-color: #fff;
+    color: aquamarine;
+    border: 2px solid aquamarine;
+}
+
+.navbar-link:active {
+    background-color: aquamarine;
+    color: aqua;
+    border: 2px solid aquamarine;
+}
+
+.logo-link {
+    font-size: 50px;
+    color: aquamarine;
+}
+
+.hero-form {
+    width: max-content;
+    margin-inline: auto;
+    margin-top: 200px;
+}
+.form-input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 20px 80px;
+    border-radius: 10px;
+}
+
+.form-input:valid {
+    color: green;
+    border-color: green;
+    border: 3px solid green;
+}
+.form-input:invalid{
+    color: red;
+     border-color: red;
+    border: 3px solid red;
+}
+
+.form-btn {
+    width: 100%;
+    padding: 20px 80px;
+    border-radius: 10px;
+    color: #fff;
+    background-color: aquamarine;
+    border: 3px solid aquamarine;
+}
+.form-btn:hover {
+    color: blueviolet;
+    background-color: antiquewhite;
+    border: 2px solid antiquewhite;
+}
+.form-btn:active {
+    color: antiquewhite;
+    background-color: blueviolet;
+     border: 2px solid blueviolet;
+}
+
+.hero {
+     background: linear-gradient(90deg, #6f13ac, #00fff2);
+    padding-bottom: 300px;
+    padding-top: 10px;
+    
+}
+
+
+
